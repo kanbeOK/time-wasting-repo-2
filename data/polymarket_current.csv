@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3308158,0x3267e309bb658d51623ae3c325c16f12a5c87ed93afcfbaba236f356555ee2d0,791456,FF Jaro vs. Vaasan Palloseura - Total Corners,FF Jaro vs. Vaasan Palloseura: Team to Take First Corner,,0.01,,,,,,,,2026-08-08T16:00:00Z,2026-11-29T01:10:31.555405+00:00
+3330212,0xf817c48650896f9411f926213871b051d775de3e9a8fe1eba76f06895e3eed45,795188,FK Polissia vs. FK Zorya Luhansk - Total Corners,FK Polissia vs. FK Zorya Luhansk: Team to Take First Corner,,0.01,,,,,,,,2026-08-17T15:00:00Z,2026-11-29T09:18:48.375072+00:00
