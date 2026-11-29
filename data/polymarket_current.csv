@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3330212,0xf817c48650896f9411f926213871b051d775de3e9a8fe1eba76f06895e3eed45,795188,FK Polissia vs. FK Zorya Luhansk - Total Corners,FK Polissia vs. FK Zorya Luhansk: Team to Take First Corner,,0.01,,,,,,,,2026-08-17T15:00:00Z,2026-11-29T09:18:48.375072+00:00
+3330396,0x514ca8b331e0c71ab9577ac2ee98d6152bd027b57f7591d8b3f694002baff010,795196,Sporting FC vs. Escorpiones de Belén - Total Corners,Sporting FC vs. Escorpiones de Belén: Team to Take First Corner,,0.0,,,,,,,,2026-08-18T02:00:00Z,2026-11-29T18:09:52.061719+00:00
