@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3330396,0x514ca8b331e0c71ab9577ac2ee98d6152bd027b57f7591d8b3f694002baff010,795196,Sporting FC vs. Escorpiones de Belén - Total Corners,Sporting FC vs. Escorpiones de Belén: Team to Take First Corner,,0.0,,,,,,,,2026-08-18T02:00:00Z,2026-11-29T18:09:52.061719+00:00
+3343807,0x079200780d7fea0d7a94cab822797f7d1c6fddd30ab61a1b2666d6ca5d87dc8a,797262,Beezie FDV above ___ one day after launch?,Beezie FDV above $500M one day after launch?,,15812.6974,1207.4025669999999,,,,,,,2028-01-01T04:59:00Z,2026-11-30T00:40:25.414085+00:00
