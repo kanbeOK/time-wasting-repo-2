@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3343807,0x079200780d7fea0d7a94cab822797f7d1c6fddd30ab61a1b2666d6ca5d87dc8a,797262,Beezie FDV above ___ one day after launch?,Beezie FDV above $500M one day after launch?,,15812.6974,1207.4025669999999,,,,,,,2028-01-01T04:59:00Z,2026-11-30T00:40:25.414085+00:00
+3343819,0x947e3672b064087637c3d6b163ccf7a01d7d36061c2572e8ed73a01402cff9c2,797263,Massachusetts Senate Election Margin of Victory,Will a candidate not listed above win the 2026 Massachusetts Senate election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-11-30T09:43:20.060163+00:00
