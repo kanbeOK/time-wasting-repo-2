@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3343819,0x947e3672b064087637c3d6b163ccf7a01d7d36061c2572e8ed73a01402cff9c2,797263,Massachusetts Senate Election Margin of Victory,Will a candidate not listed above win the 2026 Massachusetts Senate election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-11-30T09:43:20.060163+00:00
+3358383,0xa2d7ef89c8c177fc069a96a96159ca95a74543845b7790d0166851a40a8eb69f,800786,Guerrero Governor Election Winner,Will another candidate win the 2027 Guerrero Governor Election?,,0.0,0.0,,,,,,,2027-06-06T23:59:00Z,2026-11-30T23:16:20.762188+00:00
