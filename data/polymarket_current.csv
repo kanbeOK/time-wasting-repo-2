@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3360095,0xe8b8a4c4d0dc6359ff0ae60a52a1a2bf96cd468070b4251b057acd6f5a986fd6,801413,NCAA Football: Team to be Ranked #1,Will USC be Ranked #1 during the 2026-27 CFB season?,,35.81,129.8,,,,,,,,2026-12-02T11:13:15.039048+00:00
+3365572,0xa97f42f56ee7ee8b53967663abba555b953f5be930a07ec53d3be8b49bcd70fb,802307,Connecticut Governor Election Margin of Victory,Will a candidate not listed above win the 2026 Connecticut gubernatorial election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-12-03T13:45:40.954126+00:00
