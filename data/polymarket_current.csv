@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3369257,0x6dcc4ae02deba859683809b0fb0cbbc488b32171429122c9077f84f4312f6bf5,803056,Oregon Governor Election Margin of Victory,Will a candidate not listed above win the 2026 Oregon gubernatorial election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-12-05T08:55:42.100521+00:00
+3369417,0x07414b5c367c107a563491fe8b354abd5b07f099fce3b25cd57e80110ce780ff,803096,World Cup 2030: Location of Final,Will another city host the final of the 2030 FIFA World Cup?,,6617.0378,224301.61661800006,,,,,,,2028-01-01T04:59:00Z,2026-12-05T17:53:34.778044+00:00
