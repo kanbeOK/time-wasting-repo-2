@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3365754,0x3aaa2f4956ed4fcef101034442cb5a4d6970017691613571a2da99e45602a0b5,802343,Maryland Governor Election Margin of Victory,Will a candidate not listed above win the 2026 Maryland gubernatorial election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-12-05T00:49:55.203066+00:00
+3369257,0x6dcc4ae02deba859683809b0fb0cbbc488b32171429122c9077f84f4312f6bf5,803056,Oregon Governor Election Margin of Victory,Will a candidate not listed above win the 2026 Oregon gubernatorial election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-12-05T08:55:42.100521+00:00
