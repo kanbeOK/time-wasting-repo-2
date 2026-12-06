@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3369518,0xb701ff4e1c81a45d333a6d1df8d1b1e71414ea6dd5ad68ae1313ac2b299916d1,803121,Tennessee Governor Election Margin of Victory,Will a candidate not listed above win the 2026 Tennessee gubernatorial election?,,0.0,0.0,,,,,,,2026-11-03T12:00:00Z,2026-12-05T23:57:28.459374+00:00
+3372766,0x0035033a23d2c683a917c8d231901130dff6ab1248e84b4d9ead1b96c225864b,803794,Will Ukraine re-enter Huliaipole by...?,"Will Ukraine re-enter Huliaipole by December 31, 2026?",,4080.15547,17059.838991999997,,,,,,,2027-01-01T04:59:00Z,2026-12-06T07:14:11.825830+00:00
