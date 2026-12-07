@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3377001,0xcaff865580a2e9df312621d4b869e6aa79fe389aee4c2e1ecb750379ae65c062,805158,Grammys 2027: Song of the Year Winner,Will another song win Song of the Year at the 69th Annual GRAMMY Awards?,,0.0,0.0,,,,,,,2027-02-07T23:59:00Z,2026-12-06T23:11:06.678954+00:00
+3377038,0x941c0416dbaede1597e6939c5ba30e9d975d9b1145e7d050647bd72d3be08069,805159,Grammys 2027: Record of the Year Winner,Will another track win Record of the Year at the 69th Annual GRAMMY Awards?,,0.0,0.0,,,,,,,2027-02-07T23:59:00Z,2026-12-07T04:29:52.091715+00:00
