@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3377038,0x941c0416dbaede1597e6939c5ba30e9d975d9b1145e7d050647bd72d3be08069,805159,Grammys 2027: Record of the Year Winner,Will another track win Record of the Year at the 69th Annual GRAMMY Awards?,,0.0,0.0,,,,,,,2027-02-07T23:59:00Z,2026-12-07T16:08:51.968782+00:00
+3377226,0x7b1db491f7b1837ea0d43bbe2612751a925a2c6d15b758d09789c9990a711912,805187,Oscars 2027: Best Casting Winner,Will another film win Best Casting at the 99th Academy Awards?,,0.0,0.0,,,,,,,2027-03-14T23:59:00Z,2026-12-08T05:21:47.929104+00:00
