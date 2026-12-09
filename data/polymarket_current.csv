@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3377386,0xbc057326fb7433618d189d406c0660af5cb3e7d73015e255839b4d44fad72933,805199,Oscars 2027: Best Animated Feature Film Winner,Will another film win Best Animated Feature Film at the 99th Academy Awards?,,0.0,0.0,,,,,,,2027-03-14T23:59:00Z,2026-12-09T02:53:01.062183+00:00
+3377884,0xaca18470bf9b6df21775f34575559ab07b377ddcc48c9ab2df53659fd9d55f57,805328,Who will be the first to leave the Burnham Cabinet?,Will another individual be the first to leave the Burnham cabinet?,,0.0,0.0,,,,,,,2027-12-31T23:59:00Z,2026-12-09T16:20:10.779033+00:00
