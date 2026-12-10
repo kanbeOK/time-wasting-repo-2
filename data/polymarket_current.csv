@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3383267,0xc661fb4bb0aabcb6168be30b8424b50ff5d4078aadc2c35b7536cdc5706bb892,806861,FC Yelimai vs. FC Irtysh Pavlodar - Total Corners,FC Yelimai vs. FC Irtysh Pavlodar: Team to Take First Corner,,0.01,,,,,,,,2026-08-09T14:00:00Z,2026-12-10T06:23:22.181259+00:00
+3399389,0x22f361bb1b14fb2585123518fea39331a917587efddf0e822e0db2c5c1888263,810953,CD Cieza vs. Valencia CF Mestalla - Total Corners,CD Cieza vs. Valencia CF Mestalla: Team to Take First Corner,,,,,,,,,,2026-08-08T18:00:00Z,2026-12-10T23:23:46.013059+00:00
