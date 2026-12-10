@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3377884,0xaca18470bf9b6df21775f34575559ab07b377ddcc48c9ab2df53659fd9d55f57,805328,Who will be the first to leave the Burnham Cabinet?,Will another individual be the first to leave the Burnham cabinet?,,0.0,0.0,,,,,,,2027-12-31T23:59:00Z,2026-12-09T16:20:10.779033+00:00
+3383267,0xc661fb4bb0aabcb6168be30b8424b50ff5d4078aadc2c35b7536cdc5706bb892,806861,FC Yelimai vs. FC Irtysh Pavlodar - Total Corners,FC Yelimai vs. FC Irtysh Pavlodar: Team to Take First Corner,,0.01,,,,,,,,2026-08-09T14:00:00Z,2026-12-10T06:23:22.181259+00:00
