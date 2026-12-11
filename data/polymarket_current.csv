@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3399389,0x22f361bb1b14fb2585123518fea39331a917587efddf0e822e0db2c5c1888263,810953,CD Cieza vs. Valencia CF Mestalla - Total Corners,CD Cieza vs. Valencia CF Mestalla: Team to Take First Corner,,,,,,,,,,2026-08-08T18:00:00Z,2026-12-10T23:23:46.013059+00:00
+3402090,0x87b0726f23349f78c1cf67fecb1eeba536cf15b0241f1771bbcfe9cce234aae2,811445,Fantasy Football: 2026-27 WR Points Leader,Will another wide receiver be the highest-scoring WR of the 2026-27 NFL season?,,0.0,0.0,,,,,,,2027-01-27T04:59:00Z,2026-12-11T12:15:20.262609+00:00
