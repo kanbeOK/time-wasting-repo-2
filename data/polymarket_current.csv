@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3402090,0x87b0726f23349f78c1cf67fecb1eeba536cf15b0241f1771bbcfe9cce234aae2,811445,Fantasy Football: 2026-27 WR Points Leader,Will another wide receiver be the highest-scoring WR of the 2026-27 NFL season?,,0.0,0.0,,,,,,,2027-01-27T04:59:00Z,2026-12-11T12:15:20.262609+00:00
+3402223,0xee400c792b67c2cb269732cee9507a3fd83c27befa5aa01c6c6fb87c6f7a06ca,811498,WKS Slask Wroclaw vs. KS Cracovia Krakow - Total Corners,WKS Slask Wroclaw vs. KS Cracovia Krakow: Team to Take First Corner,,,,,,,,,,2026-08-09T12:45:00Z,2026-12-12T06:03:45.185804+00:00
