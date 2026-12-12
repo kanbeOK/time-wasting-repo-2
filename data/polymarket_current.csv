@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3402223,0xee400c792b67c2cb269732cee9507a3fd83c27befa5aa01c6c6fb87c6f7a06ca,811498,WKS Slask Wroclaw vs. KS Cracovia Krakow - Total Corners,WKS Slask Wroclaw vs. KS Cracovia Krakow: Team to Take First Corner,,,,,,,,,,2026-08-09T12:45:00Z,2026-12-12T06:03:45.185804+00:00
+3408299,0x1a1005c643e80be2d5f43a37eabbd38baf51ca35474e5b5ed54ffa8cb98f242d,812613,Linfield FC vs. Ballymena United - Total Corners,Linfield FC vs. Ballymena United: Team to Take First Corner,,,,,,,,,,2026-08-08T14:00:00Z,2026-12-12T22:38:52.277868+00:00
