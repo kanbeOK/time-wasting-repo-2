@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3461047,0x5d0cfa19f72f9adbb6cef12dad59f9fb8a5cbc3217b485dff206c4909be0a4dd,823231,Walsham-le-Willows FC vs. Dereham Town FC - Total Corners,Walsham-le-Willows FC vs. Dereham Town FC: Team to Take First Corner,,,,,,,,,,2026-08-11T18:45:00Z,2026-12-17T18:17:28.761622+00:00
+3485292,0x8f2ee57fa550949cc04e180f1271ca95664567079689323248440f248f7ec851,827668,IFK Mariehamn vs. Seinajoen JK - Total Corners,IFK Mariehamn vs. Seinajoen JK: Team to Take First Corner,,0.01,,,,,,,,2026-08-15T16:00:00Z,2026-12-17T22:24:41.195131+00:00
