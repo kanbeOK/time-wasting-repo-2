@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3485292,0x8f2ee57fa550949cc04e180f1271ca95664567079689323248440f248f7ec851,827668,IFK Mariehamn vs. Seinajoen JK - Total Corners,IFK Mariehamn vs. Seinajoen JK: Team to Take First Corner,,0.01,,,,,,,,2026-08-15T16:00:00Z,2026-12-17T22:24:41.195131+00:00
+3485407,0x58b9484fda55fad4f54b832184035937c409de7564a3b601dbe255dee915398c,827681,KS Cracovia Krakow vs. RKS Rakow Czestochowa - Total Corners,KS Cracovia Krakow vs. RKS Rakow Czestochowa: Team to Take First Corner,,,,,,,,,,2026-08-16T15:30:00Z,2026-12-18T01:40:47.364104+00:00
