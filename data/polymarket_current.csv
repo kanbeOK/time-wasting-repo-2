@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3495224,0x7ace2dacc805e4865f507b8668b40c8defb4c0bf52b0d795c8a646cf39bf59de,829062,Northwich Victoria FC vs. Beverley Town FC - Total Corners,Northwich Victoria FC vs. Beverley Town FC: Team to Take First Corner,,0.0,,,,,,,,2026-08-12T18:45:00Z,2026-12-18T23:30:41.485238+00:00
+3503943,0x3e40014c82bb31e192844614d67a243713198152db61fc8d8acea6f6d6dfd117,829810,Pro Football: Brock Purdy 2026-27 Regular Season Passing Yards,"Will Brock Purdy have 4,299.5+ passing yards in the 2026-27 NFL regular season?",,116.3403,5944.958139,,,,,,,2027-01-27T04:59:00Z,2026-12-19T04:52:34.036760+00:00
