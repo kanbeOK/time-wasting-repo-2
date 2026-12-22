@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3529548,0x73647c95c98cf86ebe2a53956275a5d51b28e4cb3a1ee123ba93775ba7b0096d,836138,Morocco Botola Pro: 2026-27 Winner,Will any other team win the 2026-27 Morocco Botola Pro?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-22T06:58:36.547187+00:00
+3530547,0x0cc40d2a952405314fe17a77b25e39903b84f2291a7675841244ea9148ada87c,836242,2. Bundesliga: 2026-27 Winner,Will any other team win the 2026-27 2. Bundesliga?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-22T14:55:04.901604+00:00
