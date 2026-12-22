@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3503846,0xab63b0fcf03d9fdfa5018764a725d78effdcd43c62b2cf4660e62bfc1ab34c9e,830686,Pro Football: Tyler Shough 2026-27 Regular Season Passing Yards,"Will Tyler Shough have 4,149.5+ passing yards in the 2026-27 NFL regular season?",,520.34373,5022.450488,,,,,,,2027-01-27T04:59:00Z,2026-12-22T00:20:51.811042+00:00
+3529548,0x73647c95c98cf86ebe2a53956275a5d51b28e4cb3a1ee123ba93775ba7b0096d,836138,Morocco Botola Pro: 2026-27 Winner,Will any other team win the 2026-27 Morocco Botola Pro?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-22T06:58:36.547187+00:00
