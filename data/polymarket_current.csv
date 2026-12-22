@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3530547,0x0cc40d2a952405314fe17a77b25e39903b84f2291a7675841244ea9148ada87c,836242,2. Bundesliga: 2026-27 Winner,Will any other team win the 2026-27 2. Bundesliga?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-22T14:55:04.901604+00:00
+3539735,0x02e00f6bf7dd38bef27816bd9081a81a9f5d5923f7ec42ac223b5f1e5a403469,838729,JCL T10: Kawasaki Knight Riders CC vs Tokyo Dragons CC,JCL T10: Kawasaki Knight Riders CC vs Tokyo Dragons CC - Completed match?,,,55.99,,,,,,,2026-08-23T03:00:00Z,2026-12-22T20:45:41.001943+00:00
