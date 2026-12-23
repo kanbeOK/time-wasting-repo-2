@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3543772,0xe60dfbabde211839cb394621a90dcadc4a4fe9a97fbe66ce15fe90249020cd5e,839389,Saudi Professional League: 2026-27 Runner-Up,Will any other team be runner-up in the 2026-27 Saudi Professional League?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-23T07:45:38.642519+00:00
+3552312,0x74c1c9d739ee73026b8f2642476655feabb2cc1a687056f13eb44a02dcdca5b3,840618,Will Lionel Messi announce his retirement in 2026?,Will Lionel Messi announce his retirement in 2026?,,2183.20239,41506.299194,,,,,,,2027-01-01T04:59:00Z,2026-12-23T15:40:43.318165+00:00
