@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3539735,0x02e00f6bf7dd38bef27816bd9081a81a9f5d5923f7ec42ac223b5f1e5a403469,838729,JCL T10: Kawasaki Knight Riders CC vs Tokyo Dragons CC,JCL T10: Kawasaki Knight Riders CC vs Tokyo Dragons CC - Completed match?,,,55.99,,,,,,,2026-08-23T03:00:00Z,2026-12-22T20:45:41.001943+00:00
+3543676,0x47ccc397c1768c58457e20f0632f84ce8f984fb9e368d435838dfa1381f6de90,839386,Denmark Superliga: 2026-27 Runner-Up,Will any other team be runner-up in the 2026-27 Denmark Superliga?,,0.0,0.0,,,,,,,2027-08-01T03:59:00Z,2026-12-23T01:12:45.759996+00:00
