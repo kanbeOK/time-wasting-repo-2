@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3589915,0xd78394b10d5704fe0380137b77e91e36b44dced8b1acc76866d81b5c63988f55,850180,Arenas Club Getxo vs. CA Osasuna - Total Corners,Arenas Club Getxo vs. CA Osasuna: Team to Take First Corner,,0.0,,,,,,,,2026-08-15T09:30:00Z,2026-12-25T01:40:05.243976+00:00
+3676036,0x3df2d88639b45961c3711087536d4f2d310149bc4427e2b5212b96534b306107,866585,Ashby Ivanhoe FC vs. Bedworth United FC - Total Corners,Ashby Ivanhoe FC vs. Bedworth United FC: Team to Take First Corner,,,,,,,,,,2026-08-22T14:00:00Z,2026-12-25T08:51:50.065713+00:00
