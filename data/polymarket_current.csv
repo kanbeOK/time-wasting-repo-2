@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3678241,0x3a01f491cc89eafc3e69cc9eacc4a958d88eb0afaa96dca91f5a21ef60a6f4e8,866915,CF Benfica vs. SC Viana do Alentejo - Total Corners,CF Benfica vs. SC Viana do Alentejo: Team to Take First Corner,,,,,,,,,,2026-08-30T16:00:00Z,2026-12-26T01:41:16.532333+00:00
+3678573,0x7f223f187b00f7b67e5d72648f0c9710e97ecf6b053419bd57b455eabc48aba8,866970,CD Fátima vs. Sport Benfica e Castelo Branco - Total Corners,CD Fátima vs. Sport Benfica e Castelo Branco: Team to Take First Corner,,,,,,,,,,2026-08-30T16:00:00Z,2026-12-26T08:29:24.041654+00:00
