@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3678145,0x087e2f3a2d1b1c381ca692932b2193e314167d457d7fa0258c81119145fee2b6,866888,CDC Montalegre vs. AD Ponte da Barca - Total Corners,CDC Montalegre vs. AD Ponte da Barca: Team to Take First Corner,,0.0,5.0,,,,,,,2026-08-30T16:00:00Z,2026-12-25T21:29:38.950420+00:00
+3678241,0x3a01f491cc89eafc3e69cc9eacc4a958d88eb0afaa96dca91f5a21ef60a6f4e8,866915,CF Benfica vs. SC Viana do Alentejo - Total Corners,CF Benfica vs. SC Viana do Alentejo: Team to Take First Corner,,,,,,,,,,2026-08-30T16:00:00Z,2026-12-26T01:41:16.532333+00:00
