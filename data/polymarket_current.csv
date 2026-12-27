@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3679041,0x6d1cbdd9dfc742a57bc5d19fc818acd94967e337e875c00db805da94441cf925,866998,FC Paços de Ferreira vs. AD Fafe - Total Corners,FC Paços de Ferreira vs. AD Fafe: Team to Take First Corner,,,,,,,,,,2026-08-30T16:00:00Z,2026-12-26T23:31:03.212966+00:00
+3679064,0xb3625a9dc6db66d0b4eefa6aec875c1b7b29066d9717d5ce11eef56fd41b65f0,866999,AD Machico vs. AD Camacha - Total Corners,AD Machico vs. AD Camacha: Team to Take First Corner,,,215.99499500000002,,,,,,,2026-08-30T16:00:00Z,2026-12-27T05:26:03.641290+00:00
