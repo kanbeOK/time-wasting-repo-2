@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3682838,0xc643755d2d60fe581b3a5e1c6cbf541600566c0c2a8762217eec31a5cd640c19,867541,EPL: Team to qualify for the 2027-28 UEFA Conference League,Will Ipswich Town qualify for the 2027-28 UEFA Conference League?,,189.0195,62.967387,,,,,,,2027-09-01T00:00:00Z,2026-12-28T10:14:30.450466+00:00
+3682922,0x2431e9118afa68387408609963f16da2baee273b9dbe15b9647346f198136960,867558,LaLiga: Team to qualify for the 2027-28 UEFA Champions League,Will Málaga qualify for the 2027-28 UEFA Champions League?,,442.93466,1203.5,,,,,,,2027-06-15T03:59:00Z,2026-12-28T21:02:47.438449+00:00
