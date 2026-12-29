@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3803152,0x30dc67bf28f0829a4803e1d425acae48edab3bb4db8b4d1cdfde9b5fa5df16aa,895037,AFC Fylde vs. Worthing FC - Total Corners,AFC Fylde vs. Worthing FC: Team to Take First Corner,,,,,,,,,,2026-09-05T14:00:00Z,2026-12-29T12:17:25.238368+00:00
+3847807,0xcd5957330670397215fb16875b49410625f76657bbc8da7b1d2223a6e4322548,904875,2. Bundesliga: Team promoted to Bundesliga (2026-27),Will VfL Wolfsburg be promoted to Bundesliga?,,26.88,,,,,,,,2027-07-01T03:59:00Z,2026-12-29T20:22:24.671894+00:00
