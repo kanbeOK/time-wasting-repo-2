@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3682922,0x2431e9118afa68387408609963f16da2baee273b9dbe15b9647346f198136960,867558,LaLiga: Team to qualify for the 2027-28 UEFA Champions League,Will Málaga qualify for the 2027-28 UEFA Champions League?,,442.93466,1203.5,,,,,,,2027-06-15T03:59:00Z,2026-12-28T21:02:47.438449+00:00
+3764106,0xa12e802d7cf4681ecf56bbdfc9f48aa65a7a3c0728f057bb7a64d3379138f571,886149,Fantasy Football: 2026-27 Top 12 Scoring RBs,Will Tyrone Tracy Jr. finish as a top-12 RB in the 2026-27 NFL season?,,281.5434,6640.029544,,,,,,,2027-01-27T04:59:00Z,2026-12-29T03:56:30.850210+00:00
