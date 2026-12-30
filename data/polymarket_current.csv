@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3848977,0x721d142039117ad241365c928531198f82c5aff3ba02f2b784a59c21642f676a,904956,Austrian Bundesliga: 11th Place (Relegation Survivor) 2026-27,Will another team finish 11th in the 2026-27 Austrian Bundesliga?,,0.0,0.0,,,,,,,2027-07-01T03:59:00Z,2026-12-30T01:30:11.033150+00:00
+3848977,0x721d142039117ad241365c928531198f82c5aff3ba02f2b784a59c21642f676a,904956,Austrian Bundesliga: 11th Place (Relegation Survivor) 2026-27,Will another team finish 11th in the 2026-27 Austrian Bundesliga?,,0.0,0.0,,,,,,,2027-07-01T03:59:00Z,2026-12-30T08:34:10.819571+00:00
