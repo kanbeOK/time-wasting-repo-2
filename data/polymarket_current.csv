@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3849032,0x5cfcf5e6b3348cb9569152a33e662dda56964a10f13eabec40c2f5fa21d05374,904959,Süper Lig: 3rd Place Finish 2026-27,Will another team finish 3rd in the 2026-27 Süper Lig?,,0.0,0.0,,,,,,,2027-07-01T03:59:00Z,2026-12-30T22:43:41.496837+00:00
+3849074,0x33d50041d7576a67a10f39dbc47945a334c5465eeb4a549b804841e4134dd533,904961,Japan J. League: 3rd Place Finish 2026-27,Will another team finish 3rd in the 2026-27 Japan J. League?,,0.0,0.0,,,,,,,2027-07-01T03:59:00Z,2026-12-31T03:34:03.581124+00:00
