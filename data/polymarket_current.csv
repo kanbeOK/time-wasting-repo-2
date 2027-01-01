@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-3862858,0x859504229d7285ed5dfc9ed6a5f007ec01914944bcafc08389a4d50eb6d3ecf0,907197,"Cross River, Nigeria Governor Election Winner",Will any other candidate win the 2027 Cross River State gubernatorial election?,,0.0,0.0,,,,,,,2027-02-06T23:59:00Z,2027-01-01T01:34:18.052775+00:00
+4728700,0xf82a4e77b22e14a7f0a583907b1d91da513d82d2c9eada7dfa492728d698730f,1048760,CD Ceuta 6 de Junio vs. UB Lebrijana - Total Corners,CD Ceuta 6 de Junio vs. UB Lebrijana: Team to Take First Corner,,,,,,,,,,2026-10-03T16:00:00Z,2027-01-01T09:36:55.122394+00:00
