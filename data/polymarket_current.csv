@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-4728700,0xf82a4e77b22e14a7f0a583907b1d91da513d82d2c9eada7dfa492728d698730f,1048760,CD Ceuta 6 de Junio vs. UB Lebrijana - Total Corners,CD Ceuta 6 de Junio vs. UB Lebrijana: Team to Take First Corner,,,,,,,,,,2026-10-03T16:00:00Z,2027-01-01T09:36:55.122394+00:00
+5463140,0x589dc097eae1136fb1114785d3f934a0e67eda280cd6aa0bf0c90c5b504a2a8c,1159977,Guanajuato Congress Election Winner,Will another party win the most seats in the 2027 Guanajuato Congress election?,,0.0,0.0,,,,,,,2027-06-07T03:59:00Z,2027-01-01T18:03:59.088312+00:00
