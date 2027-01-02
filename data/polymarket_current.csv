@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-5463140,0x589dc097eae1136fb1114785d3f934a0e67eda280cd6aa0bf0c90c5b504a2a8c,1159977,Guanajuato Congress Election Winner,Will another party win the most seats in the 2027 Guanajuato Congress election?,,0.0,0.0,,,,,,,2027-06-07T03:59:00Z,2027-01-01T18:03:59.088312+00:00
+5464395,0xb14723553bfd9751694a31db7c5355f2e8af9238cd10f629eabcd2a1bc958868,1160034,Sonora Congress Election Winner,Will another party win the most seats in the 2027 Sonora Congress election?,,0.0,0.0,,,,,,,2027-06-07T03:59:00Z,2027-01-02T00:00:14.567294+00:00
