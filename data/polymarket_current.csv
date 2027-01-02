@@ -1,2 +1,2 @@
 ﻿market_id,condition_id,event_id,event_title,question,category,liquidity,volume,best_bid_yes,best_ask_yes,mid_price_yes,implied_probability_pct,spread,market_status,end_date,fetched_at
-5464990,0xfdf4b5754680cf406ef489fe8d1317d04c1141fc63245c267a27cb618d7858c0,1160065,Zacatecas Congress Election Winner,Will another party win the most seats in the 2027 Zacatecas Congress election?,,0.0,0.0,,,,,,,2027-06-07T03:59:00Z,2027-01-02T05:54:58.844210+00:00
+5512152,0xd92d81f4de89875d545b18d45c4eea5c957588295613fe147f68a31b75da84d3,1165654,Chicago Fire FC vs. New York City FC - Player Props,Matt Freese: 6+ saves,,0.0,,,,,,,,2026-10-10T18:30:00Z,2027-01-02T13:27:33.896086+00:00
